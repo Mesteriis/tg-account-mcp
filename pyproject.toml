@@ -25,7 +25,7 @@ dependencies = [
   "telethon==1.45.0",
   "httpx==0.28.1",
   "pydantic>=2.13.5,<3",
-  "qrcode==8.2",
+  "qrcode==8.3.1",
   "starlette>=1.6,<2",
   "uvicorn>=0.53,<1",
   "boto3>=1.40,<2",
